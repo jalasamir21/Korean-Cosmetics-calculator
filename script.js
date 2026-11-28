@@ -3,7 +3,7 @@
    =================================================================== */
 const DOLLAR_RATE = 56;
 const SHIPPING_PER_KG = 420;   // EGP per kg
-const DISCOUNT = 0.3;          // 30% off, applied on the "discounted" branch
+const DISCOUNT = 0.35;          // 35% off, applied on the "discounted" branch
 const PROFIT = 0.25;            // 25% profit margin
 
 /*
